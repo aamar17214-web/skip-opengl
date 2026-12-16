@@ -1,10 +1,9 @@
 {
   "required": true,
-  "package": "com.example.mixin.client",
+  "package": "com.example.client.mixin",
   "compatibilityLevel": "JAVA_21",
   "client": [
-    "ExampleClientMixin",
-    "GlStateManagerMixin"
+    "ExampleClientMixin"
   ],
   "injectors": {
     "defaultRequire": 1
